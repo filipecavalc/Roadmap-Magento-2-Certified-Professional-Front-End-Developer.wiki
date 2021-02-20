@@ -3,9 +3,9 @@ Welcome to the Roadmap-Magento-2-Certified-Professional-Front-End-Developer wiki
 
 ## [Introdução](https://github.com/filipecavalc/Roadmap-Magento-2-Certified-Professional-Front-End-Developer/wiki/Introdu%C3%A7%C3%A3o)
 
-## [https://github.com/filipecavalc/Roadmap-Magento-2-Certified-Professional-Front-End-Developer/wiki/Criar-temas](Criar temas)
+## [Criar temas](https://github.com/filipecavalc/Roadmap-Magento-2-Certified-Professional-Front-End-Developer/wiki/Criar-temas)
 
-## [https://github.com/filipecavalc/Roadmap-Magento-2-Certified-Professional-Front-End-Developer/wiki/Sistema-de-configura%C3%A7%C3%A3o-de-design-Magento](Sistema de configuração de design Magento)
+## [Sistema de configuração de design Magento](https://github.com/filipecavalc/Roadmap-Magento-2-Certified-Professional-Front-End-Developer/wiki/Sistema-de-configura%C3%A7%C3%A3o-de-design-Magento)
 
 ## Layout XML em temas
 
