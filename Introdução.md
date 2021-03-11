@@ -8,7 +8,6 @@ O teste é construído para a versão 2.3.x do Magento Commerce e Magento Open S
 
 Este exame consiste principalmente em questões baseadas em cenários em um formato de múltipla escolha. Exemplos de perguntas estão incluídos em
 no final deste guia.
-
 Tempo de teste: 90 minutos. Pontuação de aprovação: 63% ou mais, 60 questões. Disponível para levar remotamente ou em um centro de teste.
 
 Tópicos do exame e a porcentagem coberta no teste.
